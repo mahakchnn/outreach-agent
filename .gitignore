@@ -5,7 +5,6 @@
 mahak_profile.json
 my_profile.json
 resumes.json
-strategy_brain_prompt.txt
 *.pdf
 
 # Generated output — keep the folder, ignore contents
