@@ -6,7 +6,7 @@
 
 ## The Problem
 
-Living in NYC or SF, there's a new company to learn about every week. Every networking call needs real prep — their LinkedIn, the company website, recent news, how they actually talk about what they're building. I was spending ~45 minutes preparing for a single conversation, 3–4 times a week.
+There's a new company to learn about every week. Every networking call needs real prep — their LinkedIn, the company website, recent news, how they actually talk about what they're building. I was spending ~45 minutes preparing for a single conversation, 3–4 times a week.
 
 So I automated it.
 
