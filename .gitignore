@@ -1,0 +1,23 @@
+# Secrets
+.env
+
+# Your personal data — never commit these
+mahak_profile.json
+my_profile.json
+resumes.json
+strategy_brain_prompt.txt
+*.pdf
+
+# Generated output — keep the folder, ignore contents
+briefs/*
+!briefs/.gitkeep
+
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# OS
+.DS_Store
+Thumbs.db

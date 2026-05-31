@@ -1,0 +1,40 @@
+{
+  "name": "Your Full Name",
+  "current": "Your current role or program (e.g. Cornell Tech MBA, graduating May 2026)",
+  "experience": "2-3 sentence summary of your background (years, industries, types of roles)",
+  "strongest_stories": [
+    "Story 1: [company] — what you did and the measurable result",
+    "Story 2: [company] — what you did and the measurable result",
+    "Story 3: [company] — what you did and the measurable result",
+    "Add more as needed"
+  ],
+  "resume_types": {
+    "implementation": {
+      "label": "Implementation Manager, Product Enablement, Onboarding",
+      "file": "resume_implementation.pdf"
+    },
+    "product_marketing": {
+      "label": "Product Marketing, GTM Strategy",
+      "file": "resume_product_marketing.pdf"
+    },
+    "customer_success": {
+      "label": "Customer Success Manager",
+      "file": "resume_customer_success.pdf"
+    },
+    "project_manager": {
+      "label": "Project Manager, Program Manager, Business Analyst",
+      "file": "resume_project_manager.pdf"
+    }
+  },
+  "tone": "conversational, specific, no corporate speak",
+  "education": "Degree, School — Degree, School",
+  "unique_angles": [
+    "What makes your background unusual or hard to replicate",
+    "Cross-industry experience, technical + commercial mix, etc.",
+    "Something specific to you"
+  ],
+  "target_roles": {
+    "primary": "The role type you're most actively targeting",
+    "secondary": "Other role types you're open to"
+  }
+}
